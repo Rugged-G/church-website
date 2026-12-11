@@ -767,8 +767,8 @@ header.sticky .menu-btn {
 
     background:
         linear-gradient(
-            rgba(65, 0, 0, 0.82),
-            rgba(0, 0, 0, 0.78)
+            rgba(255, 255, 255, 0.35),
+            rgba(255, 255, 255, 0.20)
         ),
         url('img/Praise and worship.jpg');
 
@@ -1839,8 +1839,8 @@ header.sticky .menu-btn {
 
     background:
         linear-gradient(
-            rgba(20, 20, 20, 0.78),
-            rgba(70, 0, 0, 0.72)
+            rgba(255, 255, 255, 0.35),
+            rgba(255, 255, 255, 0.20)
         ),
         url('img/Church building.jpg');
 
@@ -2837,4 +2837,3 @@ textarea:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
-```
