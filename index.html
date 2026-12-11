@@ -1,272 +1,2183 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Methodist Church | Home</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-</head>
-<body>
-    <header>
-        <nav class="navbar">
-            <div class="logo">
-                <img src="img/logo.jpg" alt="Church Logo">
-                <h2>Ebenezer Methodist Church</h2>
-            </div>
 
-            <ul class="nav-links">
-                <li><a href="#home" class="active">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#ministries">Ministries</a></li>
-                <li><a href="#events">Events</a></li>
-                <li><a href="#sermons">Sermons</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Welcome to Ebenezer Methodist Church — a place to worship, grow in faith, serve with love, and share Christ."
+    >
+
+    <meta
+        name="theme-color"
+        content="#7b1113"
+    >
+
+    <title>Ebenezer Methodist Church | Welcome</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER / NAVBAR
+    ========================== -->
+    <header id="header">
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                <img
+                    src="img/logo.jpg"
+                    alt="Ebenezer Methodist Church Logo"
+                >
+
+                <div class="logo-text">
+                    <span>Ebenezer</span>
+                    <small>Methodist Church</small>
+                </div>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="#home" class="nav-link active">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about" class="nav-link">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#services" class="nav-link">
+                        Services
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#ministries" class="nav-link">
+                        Ministries
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#events" class="nav-link">
+                        Events
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#sermons" class="nav-link">
+                        Sermons
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#gallery" class="nav-link">
+                        Gallery
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact" class="nav-link">
+                        Contact
+                    </a>
+                </li>
+
             </ul>
-            <a href="#" class="btn donate-btn">Donate</a>
-            <div class="menu-btn">
+
+            <a href="#giving" class="btn donate-btn">
+                <i class="fas fa-heart"></i>
+                Give
+            </a>
+
+            <button
+                class="menu-btn"
+                id="menuBtn"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
                 <i class="fas fa-bars"></i>
-            </div>
+            </button>
+
         </nav>
+
     </header>
 
+
+    <!-- =========================
+         HERO
+    ========================== -->
     <section class="hero" id="home">
+
         <div class="hero-overlay"></div>
+
         <div class="hero-content">
-            <h1>Welcome to <span>Ebenezer Methodist Church</span></h1>
+
+            <span class="hero-tag">
+                <i class="fas fa-cross"></i>
+                Welcome Home
+            </span>
+
+            <h1>
+                Welcome to
+                <span>Ebenezer Methodist Church</span>
+            </h1>
+
             <p>
-                Worship God, Grow in Faith, Serve with Love,
-                and Share the Gospel with the World.
+                Worship God, grow in faith, serve with love,
+                and share the Gospel with the world.
             </p>
 
             <div class="hero-buttons">
-                <a href="#" class="btn">Join Us</a>
-                <a href="#" class="btn btn-outline">Watch Sermons</a>
+
+                <a href="#services" class="btn">
+                    <i class="fas fa-church"></i>
+                    Join Us
+                </a>
+
+                <a href="#sermons" class="btn btn-outline">
+                    <i class="fas fa-play"></i>
+                    Watch Sermons
+                </a>
+
             </div>
+
+            <div class="hero-service-info">
+
+                <div>
+                    <i class="fas fa-calendar-days"></i>
+
+                    <span>
+                        <strong>Sunday Worship</strong>
+                        8:00 AM – 11:00 AM
+                    </span>
+                </div>
+
+                <div>
+                    <i class="fas fa-location-dot"></i>
+
+                    <span>
+                        <strong>We'd Love to Meet You</strong>
+                        Join us in worship
+                    </span>
+                </div>
+
+            </div>
+
         </div>
+
+        <a
+            href="#about"
+            class="scroll-down"
+            aria-label="Scroll down"
+        >
+            <span>Explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+
     </section>
 
-    <section class="about section" id="about">
-        <div class="container">
-            <div class="about-image">
-                <img src="img/logo.jpg" alt="">
+
+    <!-- =========================
+         QUICK INFO
+    ========================== -->
+    <section class="quick-info">
+
+        <div class="quick-info-container">
+
+            <div class="quick-item">
+
+                <div class="quick-icon">
+                    <i class="fas fa-church"></i>
+                </div>
+
+                <div>
+                    <span>Sunday Worship</span>
+                    <strong>8:00 AM – 11:00 AM</strong>
+                </div>
+
             </div>
+
+
+            <div class="quick-item">
+
+                <div class="quick-icon">
+                    <i class="fas fa-book-bible"></i>
+                </div>
+
+                <div>
+                    <span>Bible Study</span>
+                    <strong>Wednesday · 5:30 PM</strong>
+                </div>
+
+            </div>
+
+
+            <div class="quick-item">
+
+                <div class="quick-icon">
+                    <i class="fas fa-hands-praying"></i>
+                </div>
+
+                <div>
+                    <span>Prayer Meeting</span>
+                    <strong>Friday · 6:00 PM</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ABOUT
+    ========================== -->
+    <section class="about section" id="about">
+
+        <div class="container about-container">
+
+            <div class="about-image">
+
+                <div class="image-frame">
+
+                    <img
+                        src="img/Church building.jpg"
+                        alt="Ebenezer Methodist Church"
+                    >
+
+                </div>
+
+                <div class="about-badge">
+
+                    <i class="fas fa-cross"></i>
+
+                    <div>
+                        <strong>Faith</strong>
+                        <span>Hope & Love</span>
+                    </div>
+
+                </div>
+
+            </div>
+
 
             <div class="about-text">
-                <h5>About Us</h5>
-                <h2>Growing Together in Christ</h2>
+
+                <span class="section-label">
+                    About Our Church
+                </span>
+
+                <h2>
+                    Growing Together
+                    <span>in Christ</span>
+                </h2>
+
                 <p>
-                    Methodist Church is a Christ-centered family committed
-                    to worship, discipleship, evangelism, and serving our
+                    Ebenezer Methodist Church is a Christ-centered
+                    family committed to worship, discipleship,
+                    evangelism, fellowship, and serving our
                     community through the love of Jesus Christ.
                 </p>
-                <a href="#" class="btn">Read More</a>
+
+                <p>
+                    We believe that church is more than a building.
+                    It is a family where people can encounter God,
+                    discover their purpose, grow in faith, and make
+                    a difference in the lives of others.
+                </p>
+
+                <div class="about-points">
+
+                    <div>
+                        <i class="fas fa-check-circle"></i>
+                        Christ-centered worship
+                    </div>
+
+                    <div>
+                        <i class="fas fa-check-circle"></i>
+                        Biblical teaching
+                    </div>
+
+                    <div>
+                        <i class="fas fa-check-circle"></i>
+                        Loving fellowship
+                    </div>
+
+                    <div>
+                        <i class="fas fa-check-circle"></i>
+                        Community service
+                    </div>
+
+                </div>
+
+                <a href="#ministries" class="btn">
+                    Discover Our Church
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
             </div>
+
         </div>
+
     </section>
 
-    <section class="mission section">
-        <div class="container">
-            <div class="card">
-                <i class="fas fa-cross"></i>
+
+    <!-- =========================
+         MISSION / VISION / VALUES
+    ========================== -->
+    <section class="values section">
+
+        <div class="section-title">
+
+            <span class="section-label">
+                What We Believe
+            </span>
+
+            <h2>
+                Our Purpose & Values
+            </h2>
+
+            <p>
+                Everything we do is centered on Christ,
+                His Word, and His love.
+            </p>
+
+        </div>
+
+
+        <div class="container values-grid">
+
+            <article class="value-card">
+
+                <div class="value-icon">
+                    <i class="fas fa-cross"></i>
+                </div>
+
+                <span class="value-number">01</span>
+
                 <h3>Our Mission</h3>
-                <p>
-                    Making disciples of Jesus Christ through worship,
-                    teaching and service.
-                </p>
-            </div>
 
-            <div class="card">
-                <i class="fas fa-eye"></i>
+                <p>
+                    Making disciples of Jesus Christ through
+                    worship, teaching, fellowship, evangelism,
+                    and service.
+                </p>
+
+            </article>
+
+
+            <article class="value-card featured">
+
+                <div class="value-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+
+                <span class="value-number">02</span>
+
                 <h3>Our Vision</h3>
-                <p>
-                    Building a loving church where everyone experiences
-                    God's grace.
-                </p>
-            </div>
 
-            <div class="card"><i class="fas fa-heart"></i>
-                <h3>Core Values</h3>
                 <p>
-                    Faith, Love, Integrity, Service,
-                    Excellence and Holiness.
+                    Building a loving and spiritually vibrant
+                    church where everyone experiences God's
+                    grace and discovers their purpose.
                 </p>
-            </div>
+
+            </article>
+
+
+            <article class="value-card">
+
+                <div class="value-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+
+                <span class="value-number">03</span>
+
+                <h3>Our Values</h3>
+
+                <p>
+                    Faith, love, integrity, service, excellence,
+                    holiness, compassion, and commitment to God's Word.
+                </p>
+
+            </article>
+
         </div>
+
     </section>
 
+
+    <!-- =========================
+         DAILY BIBLE VERSE
+    ========================== -->
+    <section class="bible-section">
+
+        <div class="bible-overlay"></div>
+
+        <div class="bible-content">
+
+            <i class="fas fa-book-open bible-icon"></i>
+
+            <span>Today's Scripture</span>
+
+            <blockquote id="bibleVerse">
+                "The Lord is my shepherd; I shall not want."
+            </blockquote>
+
+            <p id="bibleReference">
+                Psalm 23:1
+            </p>
+
+            <button
+                class="verse-btn"
+                id="newVerseBtn"
+                type="button"
+            >
+                <i class="fas fa-rotate"></i>
+                Another Verse
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SERVICES
+    ========================== -->
     <section class="services section" id="services">
+
         <div class="section-title">
+
+            <span class="section-label">
+                Come Worship With Us
+            </span>
+
             <h2>Service Schedule</h2>
+
+            <p>
+                There is always a place for you at Ebenezer.
+            </p>
+
         </div>
 
-        <div class="container">
-            <div class="service-card">
-                <h3>Sunday Service</h3>
-                <h4>8:00 AM - 11:00 AM</h4>
-            </div>
 
-            <div class="service-card">
+        <div class="container services-grid">
+
+            <article class="service-card">
+
+                <div class="service-icon">
+                    <i class="fas fa-church"></i>
+                </div>
+
+                <div class="service-day">
+                    SUNDAY
+                </div>
+
+                <h3>Sunday Worship</h3>
+
+                <div class="service-time">
+                    <i class="far fa-clock"></i>
+                    8:00 AM – 11:00 AM
+                </div>
+
+                <p>
+                    Come together as one family to worship,
+                    praise, hear God's Word, and fellowship.
+                </p>
+
+                <a href="#contact">
+                    Get Directions
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <article class="service-card featured-service">
+
+                <div class="service-icon">
+                    <i class="fas fa-book-bible"></i>
+                </div>
+
+                <div class="service-day">
+                    WEDNESDAY
+                </div>
+
                 <h3>Bible Study</h3>
-                <h4>Wednesday - 5:30 PM</h4>
-            </div>
 
-            <div class="service-card">
+                <div class="service-time">
+                    <i class="far fa-clock"></i>
+                    5:30 PM
+                </div>
+
+                <p>
+                    Deepen your understanding of God's Word
+                    through study, discussion, and fellowship.
+                </p>
+
+                <a href="#contact">
+                    Learn More
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <article class="service-card">
+
+                <div class="service-icon">
+                    <i class="fas fa-hands-praying"></i>
+                </div>
+
+                <div class="service-day">
+                    FRIDAY
+                </div>
+
                 <h3>Prayer Meeting</h3>
-                <h4>Friday - 6:00 PM</h4>
-            </div>
+
+                <div class="service-time">
+                    <i class="far fa-clock"></i>
+                    6:00 PM
+                </div>
+
+                <p>
+                    Join us as we seek God's presence and
+                    stand together in prayer and faith.
+                </p>
+
+                <a href="#prayer">
+                    Request Prayer
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </article>
+
         </div>
+
     </section>
 
+
+    <!-- =========================
+         MINISTRIES
+    ========================== -->
     <section class="ministries section" id="ministries">
+
         <div class="section-title">
+
+            <span class="section-label">
+                Find Your Community
+            </span>
+
             <h2>Our Ministries</h2>
+
+            <p>
+                Grow, connect, serve, and discover a place
+                where you belong.
+            </p>
+
         </div>
 
-        <div class="container">
-            <div class="ministry-box">
-                <i class="fas fa-users"></i>
+
+        <div class="container ministries-grid">
+
+            <article class="ministry-card">
+
+                <div class="ministry-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+
                 <h3>Youth Fellowship</h3>
-            </div>
 
-            <div class="ministry-box">
-                <i class="fas fa-child"></i>
+                <p>
+                    Empowering young people to grow in Christ
+                    and live out their faith.
+                </p>
+
+                <a href="#contact">
+                    Learn More
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <article class="ministry-card">
+
+                <div class="ministry-icon">
+                    <i class="fas fa-child"></i>
+                </div>
+
                 <h3>Children Ministry</h3>
-            </div>
 
-            <div class="ministry-box">
-                <i class="fas fa-music"></i>
-                <h3>Choir</h3>
-            </div>
+                <p>
+                    Helping children discover God's love through
+                    teaching, friendship, and fun.
+                </p>
 
-            <div class="ministry-box">
-                <i class="fas fa-hand-holding-heart"></i>
+                <a href="#contact">
+                    Learn More
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <article class="ministry-card">
+
+                <div class="ministry-icon">
+                    <i class="fas fa-music"></i>
+                </div>
+
+                <h3>Choir & Music</h3>
+
+                <p>
+                    Using the gift of music to lead God's people
+                    into meaningful worship.
+                </p>
+
+                <a href="#contact">
+                    Learn More
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <article class="ministry-card">
+
+                <div class="ministry-icon">
+                    <i class="fas fa-hands-holding-child"></i>
+                </div>
+
                 <h3>Women's Fellowship</h3>
-            </div>
 
-            <div class="ministry-box">
-                <i class="fas fa-user"></i>
+                <p>
+                    Building strong women of faith through
+                    fellowship, prayer, and service.
+                </p>
+
+                <a href="#contact">
+                    Learn More
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <article class="ministry-card">
+
+                <div class="ministry-icon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+
                 <h3>Men's Fellowship</h3>
-            </div>
 
-            <div class="ministry-box">
-                <i class="fas fa-globe"></i>
+                <p>
+                    Equipping men to lead their families and
+                    communities with faith and integrity.
+                </p>
+
+                <a href="#contact">
+                    Learn More
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <article class="ministry-card">
+
+                <div class="ministry-icon">
+                    <i class="fas fa-globe"></i>
+                </div>
+
                 <h3>Evangelism Team</h3>
-            </div>
+
+                <p>
+                    Sharing the good news of Jesus Christ
+                    and reaching our community with love.
+                </p>
+
+                <a href="#contact">
+                    Learn More
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </article>
+
         </div>
+
     </section>
 
+
+    <!-- =========================
+         EVENTS
+    ========================== -->
     <section class="events section" id="events">
+
         <div class="section-title">
+
+            <span class="section-label">
+                What's Happening
+            </span>
+
             <h2>Upcoming Events</h2>
+
+            <p>
+                Come celebrate, worship, and fellowship with us.
+            </p>
+
         </div>
 
-        <div class="container">
-            <div class="event-card">
-                <img src="img/Youth Revival.jpg" alt="">
-                <h3>Youth Revival</h3>
-                <p>August 15-17, 2026</p>
-            </div>
 
-            <div class="event-card">
-                <img src="img/Praise Night.jpg" alt="">
-                <h3>Praise Night</h3>
-                <p>August 22, 2026</p>
-            </div>
+        <div class="container events-grid">
 
-            <div class="event-card">
-                <img src="img/Harvest Thanksgiving.jpg" alt="">
-                <h3>Harvest Thanksgiving</h3>
-                <p>August 29-30, 2026</p>
-            </div>
+            <article class="event-card">
+
+                <div class="event-image">
+
+                    <img
+                        src="img/Youth Revival.jpg"
+                        alt="Youth Revival"
+                    >
+
+                    <span class="event-date">
+                        <strong>15</strong>
+                        <small>AUG</small>
+                    </span>
+
+                </div>
+
+                <div class="event-content">
+
+                    <span class="event-category">
+                        <i class="fas fa-users"></i>
+                        Youth
+                    </span>
+
+                    <h3>Youth Revival</h3>
+
+                    <p>
+                        A powerful time of worship, teaching,
+                        prayer, and spiritual renewal.
+                    </p>
+
+                    <div class="event-meta">
+
+                        <span>
+                            <i class="far fa-calendar"></i>
+                            August 15–17, 2026
+                        </span>
+
+                        <span>
+                            <i class="far fa-clock"></i>
+                            See programme
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="event-btn"
+                        type="button"
+                        data-event="Youth Revival"
+                        data-date="August 15–17, 2026"
+                        data-description="A powerful time of worship, teaching, prayer, and spiritual renewal for our young people."
+                    >
+                        Event Details
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <article class="event-card">
+
+                <div class="event-image">
+
+                    <img
+                        src="img/Praise Night.jpg"
+                        alt="Praise Night"
+                    >
+
+                    <span class="event-date">
+                        <strong>22</strong>
+                        <small>AUG</small>
+                    </span>
+
+                </div>
+
+                <div class="event-content">
+
+                    <span class="event-category">
+                        <i class="fas fa-music"></i>
+                        Worship
+                    </span>
+
+                    <h3>Praise Night</h3>
+
+                    <p>
+                        An evening of heartfelt praise,
+                        worship, thanksgiving, and fellowship.
+                    </p>
+
+                    <div class="event-meta">
+
+                        <span>
+                            <i class="far fa-calendar"></i>
+                            December 11, 2026
+                        </span>
+
+                        <span>
+                            <i class="far fa-clock"></i>
+                            Evening
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="event-btn"
+                        type="button"
+                        data-event="Praise Night"
+                        data-date="August 22, 2026"
+                        data-description="An evening of heartfelt praise, worship, thanksgiving, and fellowship."
+                    >
+                        Event Details
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <article class="event-card">
+
+                <div class="event-image">
+
+                    <img
+                        src="img/Harvest Thanksgiving.jpg"
+                        alt="Harvest Thanksgiving"
+                    >
+
+                    <span class="event-date">
+                        <strong>29</strong>
+                        <small>AUG</small>
+                    </span>
+
+                </div>
+
+                <div class="event-content">
+
+                    <span class="event-category">
+                        <i class="fas fa-hands-praying"></i>
+                        Thanksgiving
+                    </span>
+
+                    <h3>Harvest Thanksgiving</h3>
+
+                    <p>
+                        Join us as we give thanks to God for
+                        His faithfulness and blessings.
+                    </p>
+
+                    <div class="event-meta">
+
+                        <span>
+                            <i class="far fa-calendar"></i>
+                            August 29–30, 2026
+                        </span>
+
+                        <span>
+                            <i class="far fa-clock"></i>
+                            Church Service
+                        </span>
+
+                    </div>
+
+                    <button
+                        class="event-btn"
+                        type="button"
+                        data-event="Harvest Thanksgiving"
+                        data-date="August 29–30, 2026"
+                        data-description="Join us as we give thanks to God for His faithfulness and blessings."
+                    >
+                        Event Details
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
         </div>
+
     </section>
 
+
+    <!-- =========================
+         SERMONS
+    ========================== -->
     <section class="sermons section" id="sermons">
+
         <div class="section-title">
+
+            <span class="section-label">
+                Grow Through God's Word
+            </span>
+
             <h2>Latest Sermons</h2>
+
+            <p>
+                Listen, watch, and grow through biblical teaching.
+            </p>
+
         </div>
 
-        <div class="container">
-            <div class="sermon-card">
-                <img src="img/Charge your spirit.png" alt="">
-                <h3>The stamina of the spirit</h3>
-                <a href="https://youtu.be/sx-3vOeGTks?si=qzzBks829ebiM0hz" class="btn">Watch</a>
-            </div>
 
-            <div class="sermon-card">
-                <img src="img/The every morning prayer.png" alt="">
-                <h3>The Every Morning prayer</h3>
-                <a href="https://youtu.be/ZbLEpAE-IF8?si=LjXiXSEgUYAxR1rl" class="btn">Watch</a>
-            </div>
+        <div class="container sermons-grid">
 
-            <div class="sermon-card">
-                <img src="img/Living Holy.jpg" alt="">
-                <h3>Living Holy</h3>
-                <a href="#" class="btn">Watch</a>
-            </div>
+            <article class="sermon-card">
+
+                <div class="sermon-image">
+
+                    <img
+                        src="img/Charge your spirit.png"
+                        alt="The Stamina of the Spirit"
+                    >
+
+                    <a
+                        href="https://youtu.be/sx-3vOeGTks?si=qzzBks829ebiM0hz"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="play-btn"
+                        aria-label="Watch The Stamina of the Spirit"
+                    >
+                        <i class="fas fa-play"></i>
+                    </a>
+
+                </div>
+
+                <div class="sermon-content">
+
+                    <span>
+                        <i class="fas fa-video"></i>
+                        Sermon
+                    </span>
+
+                    <h3>The Stamina of the Spirit</h3>
+
+                    <p>
+                        Strengthening your spirit and remaining
+                        steadfast in your walk with God.
+                    </p>
+
+                    <a
+                        href="https://youtu.be/sx-3vOeGTks?si=qzzBks829ebiM0hz"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="sermon-link"
+                    >
+                        Watch Sermon
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <article class="sermon-card">
+
+                <div class="sermon-image">
+
+                    <img
+                        src="img/The every morning prayer.png"
+                        alt="The Every Morning Prayer"
+                    >
+
+                    <a
+                        href="https://youtu.be/ZbLEpAE-IF8?si=LjXiXSEgUYAxR1rl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="play-btn"
+                        aria-label="Watch The Every Morning Prayer"
+                    >
+                        <i class="fas fa-play"></i>
+                    </a>
+
+                </div>
+
+                <div class="sermon-content">
+
+                    <span>
+                        <i class="fas fa-video"></i>
+                        Sermon
+                    </span>
+
+                    <h3>The Every Morning Prayer</h3>
+
+                    <p>
+                        Begin each day with prayer, faith,
+                        gratitude, and dependence on God.
+                    </p>
+
+                    <a
+                        href="https://youtu.be/ZbLEpAE-IF8?si=LjXiXSEgUYAxR1rl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="sermon-link"
+                    >
+                        Watch Sermon
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <article class="sermon-card">
+
+                <div class="sermon-image">
+
+                    <img
+                        src="img/Living Holy.jpg"
+                        alt="Living Holy"
+                    >
+
+                    <button
+                        class="play-btn"
+                        type="button"
+                        id="livingHolyBtn"
+                        aria-label="Watch Living Holy"
+                    >
+                        <i class="fas fa-play"></i>
+                    </button>
+
+                </div>
+
+                <div class="sermon-content">
+
+                    <span>
+                        <i class="fas fa-book-bible"></i>
+                        Teaching
+                    </span>
+
+                    <h3>Living Holy</h3>
+
+                    <p>
+                        Discover what it means to live a life
+                        that reflects the character of Christ.
+                    </p>
+
+                    <button
+                        class="sermon-link sermon-button"
+                        type="button"
+                        id="livingHolyLink"
+                    >
+                        Watch Sermon
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
         </div>
+
+        <div class="section-action">
+
+            <a href="#contact" class="btn btn-dark">
+                Explore More Sermons
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
     </section>
 
-    <section class="gallery section" id="gallery">
-        <div class="section-title">
-            <h2>Gallery</h2>
+
+    <!-- =========================
+         PRAYER CTA
+    ========================== -->
+    <section class="prayer-cta" id="prayer">
+
+        <div class="prayer-overlay"></div>
+
+        <div class="container prayer-container">
+
+            <div class="prayer-icon">
+                <i class="fas fa-hands-praying"></i>
+            </div>
+
+            <div class="prayer-text">
+
+                <span>We Believe in the Power of Prayer</span>
+
+                <h2>
+                    How can we pray for you?
+                </h2>
+
+                <p>
+                    You don't have to walk through life's challenges
+                    alone. Share your prayer request with us and
+                    let us stand with you in faith.
+                </p>
+
+            </div>
+
+            <button
+                class="btn prayer-btn"
+                id="prayerBtn"
+                type="button"
+            >
+                Submit Prayer Request
+                <i class="fas fa-arrow-right"></i>
+            </button>
+
         </div>
+
+    </section>
+
+
+    <!-- =========================
+         TESTIMONIES
+    ========================== -->
+    <section class="testimonies section">
+
+        <div class="section-title">
+
+            <span class="section-label">
+                Stories of Faith
+            </span>
+
+            <h2>God Is Still Working</h2>
+
+            <p>
+                We celebrate the goodness and faithfulness of God.
+            </p>
+
+        </div>
+
+
+        <div class="container testimonies-grid">
+
+            <article class="testimony-card">
+
+                <div class="quote-icon">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+
+                <p>
+                    "Ebenezer has been a place where my faith has
+                    grown stronger. The love and fellowship of the
+                    church family have been a blessing to me."
+                </p>
+
+                <div class="testimony-author">
+                    <div class="author-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+
+                    <div>
+                        <strong>Church Member</strong>
+                        <span>Ebenezer Family</span>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <article class="testimony-card">
+
+                <div class="quote-icon">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+
+                <p>
+                    "Through prayer and the Word of God, I have
+                    experienced God's faithfulness in ways I never
+                    imagined."
+                </p>
+
+                <div class="testimony-author">
+                    <div class="author-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+
+                    <div>
+                        <strong>Church Member</strong>
+                        <span>Ebenezer Family</span>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <article class="testimony-card">
+
+                <div class="quote-icon">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+
+                <p>
+                    "The church has become more than a place I attend.
+                    It has become a family where I can worship, serve,
+                    and grow."
+                </p>
+
+                <div class="testimony-author">
+                    <div class="author-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+
+                    <div>
+                        <strong>Church Member</strong>
+                        <span>Ebenezer Family</span>
+                    </div>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         GALLERY
+    ========================== -->
+    <section class="gallery section" id="gallery">
+
+        <div class="section-title">
+
+            <span class="section-label">
+                Life At Ebenezer
+            </span>
+
+            <h2>Church Gallery</h2>
+
+            <p>
+                Moments of worship, fellowship, service, and joy.
+            </p>
+
+        </div>
+
 
         <div class="container gallery-grid">
-            <img src="img/Sunday service.jpg" alt="">
-            <img src="img/Praise and worship.jpg" alt="">
-            <img src="img/Church building.jpg" alt="">
-            <img src="img/Youth Fellowship.jpg" alt="">
-            <img src="img/Communion service.jpg" alt="">
-            <img src="img/Prayer time.jpg" alt="">
+
+            <button
+                class="gallery-item"
+                type="button"
+                data-image="img/Sunday service.jpg"
+                data-alt="Sunday Service"
+            >
+                <img
+                    src="img/Sunday service.jpg"
+                    alt="Sunday Service"
+                >
+
+                <span class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </span>
+            </button>
+
+
+            <button
+                class="gallery-item"
+                type="button"
+                data-image="img/Praise and worship.jpg"
+                data-alt="Praise and Worship"
+            >
+                <img
+                    src="img/Praise and worship.jpg"
+                    alt="Praise and Worship"
+                >
+
+                <span class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </span>
+            </button>
+
+
+            <button
+                class="gallery-item"
+                type="button"
+                data-image="img/Church building.jpg"
+                data-alt="Church Building"
+            >
+                <img
+                    src="img/Church building.jpg"
+                    alt="Church Building"
+                >
+
+                <span class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </span>
+            </button>
+
+
+            <button
+                class="gallery-item"
+                type="button"
+                data-image="img/Youth Fellowship.jpg"
+                data-alt="Youth Fellowship"
+            >
+                <img
+                    src="img/Youth Fellowship.jpg"
+                    alt="Youth Fellowship"
+                >
+
+                <span class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </span>
+            </button>
+
+
+            <button
+                class="gallery-item"
+                type="button"
+                data-image="img/Communion service.jpg"
+                data-alt="Communion Service"
+            >
+                <img
+                    src="img/Communion service.jpg"
+                    alt="Communion Service"
+                >
+
+                <span class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </span>
+            </button>
+
+
+            <button
+                class="gallery-item"
+                type="button"
+                data-image="img/Prayer time.jpg"
+                data-alt="Prayer Time"
+            >
+                <img
+                    src="img/Prayer time.jpg"
+                    alt="Prayer Time"
+                >
+
+                <span class="gallery-overlay">
+                    <i class="fas fa-expand"></i>
+                </span>
+            </button>
+
         </div>
+
     </section>
 
-    <section class="pastor section">
-        <div class="container">
-            <img src="img/Reverend Kalu Peter.jpg" alt="Pastor">
 
-            <div>
-                <h2>Meet Our Minister</h2>
+    <!-- =========================
+         MINISTER
+    ========================== -->
+    <section class="pastor section">
+
+        <div class="container pastor-container">
+
+            <div class="pastor-image">
+
+                <img
+                    src="img/Reverend Kalu Peter.jpg"
+                    alt="Reverend Kalu Peter"
+                >
+
+                <div class="pastor-badge">
+
+                    <i class="fas fa-cross"></i>
+
+                    <div>
+                        <strong>Our Minister</strong>
+                        <span>Serving God's People</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="pastor-content">
+
+                <span class="section-label">
+                    Meet Our Minister
+                </span>
+
+                <h2>
+                    Leading With
+                    <span>Faith & Love</span>
+                </h2>
+
                 <p>
                     We are blessed with dedicated leadership committed
                     to teaching God's Word, shepherding the church,
-                    and serving the community with compassion.
+                    encouraging spiritual growth, and serving the
+                    community with compassion.
                 </p>
+
+                <p>
+                    Through faithful leadership and a heart for God's
+                    people, our minister continues to help the church
+                    grow in faith, unity, and service.
+                </p>
+
+                <div class="pastor-signature">
+                    <strong>Rev. Kalu Peter</strong>
+                    <span>Minister, Ebenezer Methodist Church</span>
+                </div>
+
             </div>
+
         </div>
+
     </section>
 
+
+    <!-- =========================
+         GIVING
+    ========================== -->
+    <section class="giving section" id="giving">
+
+        <div class="container giving-container">
+
+            <div class="giving-content">
+
+                <span class="section-label">
+                    Give With Purpose
+                </span>
+
+                <h2>
+                    Your Generosity
+                    <span>Makes a Difference</span>
+                </h2>
+
+                <p>
+                    Your giving helps support worship, ministry,
+                    outreach, community service, and the continued
+                    work of God's Kingdom through Ebenezer Methodist
+                    Church.
+                </p>
+
+                <div class="giving-options">
+
+                    <div>
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>Tithe & Offering</span>
+                    </div>
+
+                    <div>
+                        <i class="fas fa-building"></i>
+                        <span>Church Projects</span>
+                    </div>
+
+                    <div>
+                        <i class="fas fa-globe"></i>
+                        <span>Missions & Outreach</span>
+                    </div>
+
+                </div>
+
+                <button
+                    class="btn"
+                    id="giveBtn"
+                    type="button"
+                >
+                    Give Online
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+
+            <div class="giving-card">
+
+                <div class="giving-card-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+
+                <h3>Give Today</h3>
+
+                <p>
+                    Every gift, big or small, helps us serve
+                    God's people and our community.
+                </p>
+
+                <div class="giving-card-divider"></div>
+
+                <span>
+                    "God loves a cheerful giver."
+                </span>
+
+                <small>
+                    — 2 Corinthians 9:7
+                </small>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACT
+    ========================== -->
     <section class="contact section" id="contact">
+
         <div class="section-title">
-            <h2>Contact Us</h2>
+
+            <span class="section-label">
+                We'd Love To Hear From You
+            </span>
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                Have a question, need prayer, or want to visit?
+                Reach out to us.
+            </p>
+
         </div>
 
-        <div class="container">
-            <form>
-                <input type="text" placeholder="Full Name">
-                <input type="email" placeholder="Email Address">
-                <textarea placeholder="Your Message"></textarea>
-                <button class="btn">Send Message</button>
+
+        <div class="container contact-container">
+
+            <div class="contact-info">
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+
+                    <div>
+                        <span>Our Location</span>
+                        <strong>Ebenezer Methodist Church</strong>
+                        <p>
+                            Church address can be added here.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+
+                    <div>
+                        <span>Call Us</span>
+                        <strong>Church Phone Number</strong>
+                        <p>
+                            We're available to answer your questions.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+
+                    <div>
+                        <span>Email Us</span>
+                        <strong>church@email.com</strong>
+                        <p>
+                            Send us a message anytime.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+
+                    <div>
+                        <span>WhatsApp</span>
+                        <strong>Chat With Us</strong>
+                        <p>
+                            Connect with our church team.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <form
+                class="contact-form"
+                id="contactForm"
+            >
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="subject">
+                        Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="How can we help?"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Your Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn"
+                >
+                    Send Message
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+
             </form>
+
         </div>
+
     </section>
-    <footer>
-        <h2>Methodist Church</h2>
-        <p>Growing in Faith • Serving in Love • Sharing Christ</p>
-        <div class="socials">
-            <a href="#"><i class="fab fa-facebook-f"></i></a>
-            <a href="#"><i class="fab fa-instagram"></i></a>
-            <a href="#"><i class="fab fa-youtube"></i></a>
-            <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+
+    <!-- =========================
+         MAP PLACEHOLDER
+    ========================== -->
+    <section class="map-section">
+
+        <div class="map-placeholder">
+
+            <div class="map-content">
+
+                <div class="map-icon">
+                    <i class="fas fa-location-dot"></i>
+                </div>
+
+                <h3>Find Ebenezer Methodist Church</h3>
+
+                <p>
+                    Our Google Maps location will be added here.
+                </p>
+
+                <a
+                    href="#contact"
+                    class="btn"
+                >
+                    Get Directions
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
         </div>
-        <p>© 2026 Methodist Church. All Rights Reserved.</p>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer>
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="footer-logo">
+
+                    <img
+                        src="img/logo.jpg"
+                        alt="Ebenezer Methodist Church Logo"
+                    >
+
+                    <div>
+                        <strong>Ebenezer</strong>
+                        <span>Methodist Church</span>
+                    </div>
+
+                </a>
+
+                <p>
+                    Growing in faith, serving in love,
+                    and sharing Christ with our community
+                    and the world.
+                </p>
+
+                <div class="socials">
+
+                    <a
+                        href="#"
+                        aria-label="Facebook"
+                    >
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="Instagram"
+                    >
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="YouTube"
+                    >
+                        <i class="fab fa-youtube"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="X"
+                    >
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#ministries">Ministries</a>
+                <a href="#events">Events</a>
+                <a href="#sermons">Sermons</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Connect</h3>
+
+                <a href="#prayer">Prayer Request</a>
+                <a href="#giving">Give Online</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-service">
+
+                <h3>Join Us</h3>
+
+                <p>
+                    Come as you are and worship with us.
+                    Everyone is welcome.
+                </p>
+
+                <div>
+
+                    <strong>Sunday Worship</strong>
+                    <span>8:00 AM – 11:00 AM</span>
+
+                </div>
+
+                <div>
+
+                    <strong>Wednesday Bible Study</strong>
+                    <span>5:30 PM</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Ebenezer Methodist Church.
+                All Rights Reserved.
+            </p>
+
+            <p>
+                Built with
+                <i class="fas fa-heart"></i>
+                for God's glory.
+            </p>
+
+        </div>
+
     </footer>
 
+
+    <!-- =========================
+         FLOATING WHATSAPP
+    ========================== -->
+    <a
+        href="#"
+        class="whatsapp-btn"
+        id="whatsappBtn"
+        aria-label="Chat with us on WhatsApp"
+    >
+        <i class="fab fa-whatsapp"></i>
+        <span>Chat With Us</span>
+    </a>
+
+
+    <!-- =========================
+         BACK TO TOP
+    ========================== -->
+    <button
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top"
+    >
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+    <!-- =========================
+         EVENT MODAL
+    ========================== -->
+    <div
+        class="modal"
+        id="eventModal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-overlay"></div>
+
+        <div class="modal-content">
+
+            <button
+                class="modal-close"
+                type="button"
+                aria-label="Close modal"
+            >
+                <i class="fas fa-xmark"></i>
+            </button>
+
+            <div class="modal-icon">
+                <i class="fas fa-calendar-days"></i>
+            </div>
+
+            <span>Church Event</span>
+
+            <h2 id="modalEventTitle">
+                Event Title
+            </h2>
+
+            <p
+                class="modal-date"
+                id="modalEventDate"
+            >
+                Event Date
+            </p>
+
+            <p id="modalEventDescription">
+                Event description.
+            </p>
+
+            <a
+                href="#contact"
+                class="btn"
+                id="modalContactBtn"
+            >
+                Contact Church
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         PRAYER MODAL
+    ========================== -->
+    <div
+        class="modal"
+        id="prayerModal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-overlay"></div>
+
+        <div class="modal-content prayer-modal-content">
+
+            <button
+                class="modal-close"
+                type="button"
+                aria-label="Close prayer form"
+            >
+                <i class="fas fa-xmark"></i>
+            </button>
+
+            <div class="modal-icon">
+                <i class="fas fa-hands-praying"></i>
+            </div>
+
+            <span>Prayer Request</span>
+
+            <h2>How Can We Pray For You?</h2>
+
+            <p>
+                Share your request with us. Your prayer request
+                will be treated with care and confidentiality.
+            </p>
+
+            <form id="prayerForm">
+
+                <input
+                    type="text"
+                    id="prayerName"
+                    placeholder="Your name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="prayerEmail"
+                    placeholder="Email address"
+                >
+
+                <textarea
+                    id="prayerRequest"
+                    placeholder="Write your prayer request..."
+                    required
+                ></textarea>
+
+                <label class="private-check">
+
+                    <input
+                        type="checkbox"
+                        id="privatePrayer"
+                    >
+
+                    <span>
+                        Keep my prayer request private.
+                    </span>
+
+                </label>
+
+                <button
+                    type="submit"
+                    class="btn"
+                >
+                    Submit Prayer Request
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         GIVING MODAL
+    ========================== -->
+    <div
+        class="modal"
+        id="givingModal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-overlay"></div>
+
+        <div class="modal-content">
+
+            <button
+                class="modal-close"
+                type="button"
+                aria-label="Close giving information"
+            >
+                <i class="fas fa-xmark"></i>
+            </button>
+
+            <div class="modal-icon">
+                <i class="fas fa-heart"></i>
+            </div>
+
+            <span>Give To Ebenezer</span>
+
+            <h2>Thank You For Your Generosity</h2>
+
+            <p>
+                Online giving will be connected once the church's
+                official payment details are provided.
+            </p>
+
+            <div class="giving-notice">
+
+                <i class="fas fa-circle-info"></i>
+
+                <span>
+                    Payment information will be added here.
+                </span>
+
+            </div>
+
+            <a
+                href="#contact"
+                class="btn"
+            >
+                Contact Church
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         GALLERY LIGHTBOX
+    ========================== -->
+    <div
+        class="lightbox"
+        id="lightbox"
+        aria-hidden="true"
+    >
+
+        <button
+            class="lightbox-close"
+            type="button"
+            aria-label="Close image"
+        >
+            <i class="fas fa-xmark"></i>
+        </button>
+
+        <img
+            id="lightboxImage"
+            src=""
+            alt=""
+        >
+
+        <p id="lightboxCaption"></p>
+
+    </div>
+
+
+    <!-- =========================
+         TOAST
+    ========================== -->
+    <div
+        class="toast"
+        id="toast"
+        role="status"
+    >
+
+        <i class="fas fa-circle-check"></i>
+
+        <span id="toastMessage">
+            Success!
+        </span>
+
+    </div>
+
+
+    <!-- Main JavaScript -->
     <script src="script.js"></script>
 
 </body>
